@@ -1,0 +1,1669 @@
+{
+  "shelves": [
+    {
+      "id": "e1-intro",
+      "name": "Foundations and Pre-Socratics",
+      "collection": "final"
+    },
+    {
+      "id": "e1-plato",
+      "name": "Plato",
+      "collection": "final"
+    },
+    {
+      "id": "e1-aristotle",
+      "name": "Aristotle",
+      "collection": "final"
+    },
+    {
+      "id": "e1-epicurus",
+      "name": "Epicurus",
+      "collection": "final"
+    },
+    {
+      "id": "e1-stoics",
+      "name": "Stoicism",
+      "collection": "final"
+    },
+    {
+      "id": "e2-descartes",
+      "name": "Descartes",
+      "collection": "final"
+    },
+    {
+      "id": "e2-locke",
+      "name": "Locke",
+      "collection": "final"
+    },
+    {
+      "id": "e2-kant",
+      "name": "Kant",
+      "collection": "final"
+    },
+    {
+      "id": "e2-nietzsche",
+      "name": "Nietzsche",
+      "collection": "final"
+    },
+    {
+      "id": "e3-husserl",
+      "name": "Husserl",
+      "collection": "final"
+    },
+    {
+      "id": "e3-heidegger",
+      "name": "Heidegger",
+      "collection": "final"
+    },
+    {
+      "id": "e3-derrida",
+      "name": "Derrida",
+      "collection": "final"
+    }
+  ],
+  "books": [
+    {
+      "id": "phil-e1-q01",
+      "shelf": "e1-intro",
+      "term": "Complete the definition of philosophy given in class.",
+      "definition": "human, ontology, epistemology, justice, beauty",
+      "page": "Exam 1, Question 1",
+      "exam": 1,
+      "prompt": "Complete the definition of philosophy given in class.\n\n\"A _____ attempt to understand the world by answering such questions as “what is reality?” (_____), “how do we know what reality is?” (_____), “what is _____?” (ethics), “what is _____?” (aesthetics).\"",
+      "answers": [
+        "human",
+        "ontology",
+        "epistemology",
+        "justice",
+        "beauty"
+      ]
+    },
+    {
+      "id": "phil-e1-q02",
+      "shelf": "e1-intro",
+      "term": "What are the two things involved in the process of understanding?",
+      "definition": "Naming, Systematization, Systematizing, Systematization, Systematizing, Naming",
+      "page": "Exam 1, Question 2",
+      "exam": 1,
+      "prompt": "What are the two things involved in the process of understanding?\n\n_____\n_____",
+      "answerDisplay": "[Naming, Systematization, Systematizing], [Systematization, Systematizing, Naming]",
+      "answers": [
+        "Naming, Systematization, Systematizing",
+        "Systematization, Systematizing, Naming"
+      ]
+    },
+    {
+      "id": "phil-e1-q03",
+      "shelf": "e1-intro",
+      "term": "Give two biblical references that show that the Bible has nothing positive to say about philosophy. Note: please spell out the books of the Bible (e.g., Genesis 1:1, rather than Gen. 1:1).",
+      "definition": "Colossians 2:8, 1 Corinthians 1:18-25, Ecclesiastes 1:12-18, Colossians 2:8, 1 Corinthians 1:18-25, Ecclesiastes 1:12-18",
+      "page": "Exam 1, Question 3",
+      "exam": 1,
+      "prompt": "Give two biblical references that show that the Bible has nothing positive to say about philosophy. Note: please spell out the books of the Bible (e.g., Genesis 1:1, rather than Gen. 1:1).\n\n_____\n_____",
+      "answerDisplay": "[Colossians 2:8, 1 Corinthians 1:18-25, Ecclesiastes 1:12-18], [Colossians 2:8, 1 Corinthians 1:18-25, Ecclesiastes 1:12-18]",
+      "answers": [
+        "Colossians 2:8, 1 Corinthians 1:18-25, Ecclesiastes 1:12-18",
+        "Colossians 2:8, 1 Corinthians 1:18-25, Ecclesiastes 1:12-18"
+      ]
+    },
+    {
+      "id": "phil-e1-q04",
+      "shelf": "e1-intro",
+      "term": "What is the name of the debate (in the sciences, the languages, and the faith/reason relationship) that discusses whether two separate systems have a common ground for interaction or not?",
+      "definition": "Commensurability, commensurability",
+      "page": "Exam 1, Question 4",
+      "exam": 1,
+      "prompt": "What is the name of the debate (in the sciences, the languages, and the faith/reason relationship) that discusses whether two separate systems have a common ground for interaction or not?\n\n_____",
+      "answers": [
+        "Commensurability, commensurability"
+      ]
+    },
+    {
+      "id": "phil-e1-q05",
+      "shelf": "e1-intro",
+      "term": "What are the three rationalistic arguments for the existence of God?",
+      "definition": "cosmological, teleological, ontological, suppress, reality",
+      "page": "Exam 1, Question 5",
+      "exam": 1,
+      "prompt": "What are the three rationalistic arguments for the existence of God?\n\nThe _____ argument, which proves the existence of God from creation.\nThe _____ argument, which proves the existence of God from design in nature.\nThe _____ argument, which proves the existence of God from our ability to think of a perfect being.\nAccording to Romans 1:19-22, why do the first two arguments not work?\n\nUnbelievers _____ an innate awareness of God and resort to alternative explanations.\nWhat is the problem with the third argument?\n\nIt confuses existence in thought with existence in _____.",
+      "answers": [
+        "cosmological",
+        "teleological",
+        "ontological",
+        "suppress",
+        "reality"
+      ]
+    },
+    {
+      "id": "phil-e1-q06",
+      "shelf": "e1-intro",
+      "term": "What is the name of the parable that best describes the unregenerated persons' approach to understanding what reality is?",
+      "definition": "blind, elephant",
+      "page": "Exam 1, Question 6",
+      "exam": 1,
+      "prompt": "What is the name of the parable that best describes the unregenerated persons' approach to understanding what reality is?\n\nThe parable of _____ men and an _____.",
+      "answers": [
+        "blind",
+        "elephant"
+      ]
+    },
+    {
+      "id": "phil-e1-q07",
+      "shelf": "e1-intro",
+      "term": "What does the above (I-5a) parable illustrate?",
+      "definition": "partial, whole",
+      "page": "Exam 1, Question 7",
+      "exam": 1,
+      "prompt": "What does the above (I-5a) parable illustrate?\n\nThe philosophers essentialize their _____ understanding of reality and present it as the _____ picture of reality.",
+      "answers": [
+        "partial",
+        "whole"
+      ]
+    },
+    {
+      "id": "phil-e1-q08",
+      "shelf": "e1-intro",
+      "term": "Give two reasons (in the order presented in class) a Christian should study philosophy and biblical support for each reason. (Please spell out the entire name of the books of the Bible.)",
+      "definition": "sanctification, Romans 12:2, 2 Corinthians 10:3-5, evangelism, 1 Peter 3:15",
+      "page": "Exam 1, Question 8",
+      "exam": 1,
+      "prompt": "Give two reasons (in the order presented in class) a Christian should study philosophy and biblical support for each reason. (Please spell out the entire name of the books of the Bible.)\n\nFor _____ (_____)\nFor _____ (_____)",
+      "answerDisplay": "sanctification, [Romans 12:2, 2 Corinthians 10:3-5], evangelism, 1 Peter 3:15",
+      "answers": [
+        "sanctification",
+        "Romans 12:2, 2 Corinthians 10:3-5",
+        "evangelism",
+        "1 Peter 3:15"
+      ]
+    },
+    {
+      "id": "phil-e1-q09",
+      "shelf": "e1-intro",
+      "term": "What is the name of the discourse that rejects spiritual explanations of the existence of reality and resorts to naturalistic explanations, instead?",
+      "definition": "Epistemic",
+      "page": "Exam 1, Question 9",
+      "exam": 1,
+      "prompt": "What is the name of the discourse that rejects spiritual explanations of the existence of reality and resorts to naturalistic explanations, instead?\n\n_____ Discourse",
+      "answers": [
+        "Epistemic"
+      ]
+    },
+    {
+      "id": "phil-e1-q10",
+      "shelf": "e1-intro",
+      "term": "What does Thales say the substance/essence of reality is?",
+      "definition": "Water, Anaximander, Air, Empedocles, Atoms",
+      "page": "Exam 1, Question 10",
+      "exam": 1,
+      "prompt": "What does Thales say the substance/essence of reality is?\n_____\nWhat is the name of the pre-Socratic philosopher that believed the reality is made of Apeiron (\"infinite\" or \"boundless\")?\n_____\nWhat does Anaximenes say the substance/essence of reality is?\n_____\nWhat is the name of the pre-Socratic philosopher that believed the reality is made of four elements (i.e., earth, air, water, and fire)?\n_____\nWhat is the name of the elemental particles that Leucippus and Democritus say form everything in the world?\n_____",
+      "answers": [
+        "Water",
+        "Anaximander",
+        "Air",
+        "Empedocles",
+        "Atoms"
+      ]
+    },
+    {
+      "id": "phil-e1-q11",
+      "shelf": "e1-intro",
+      "term": "What are the two dualisms that Pythagoras taught?",
+      "definition": "body, matter, numbers, number",
+      "page": "Exam 1, Question 11",
+      "exam": 1,
+      "prompt": "What are the two dualisms that Pythagoras taught?\n\nThe dualism of soul and _____.\nThe dualism of form and _____.\nOf what does he say that the form is made up?\n_____",
+      "answerDisplay": "body, matter, [numbers, number]",
+      "answers": [
+        "body",
+        "matter",
+        "numbers, number"
+      ]
+    },
+    {
+      "id": "phil-e1-q12",
+      "shelf": "e1-intro",
+      "term": "Parmenides separated reality into (transient and changing) appearance and (permanent and unchanging) what?",
+      "definition": "Being",
+      "page": "Exam 1, Question 12",
+      "exam": 1,
+      "prompt": "Parmenides separated reality into (transient and changing) appearance and (permanent and unchanging) what?\n\n_____",
+      "answers": [
+        "Being"
+      ]
+    },
+    {
+      "id": "phil-e1-q13",
+      "shelf": "e1-intro",
+      "term": "What are the three characteristics of Heraclitus's view of reality?",
+      "definition": "Fire, Energy, Flux, Becoming, Flux, Fire, Energy, Becoming, opposites",
+      "page": "Exam 1, Question 13",
+      "exam": 1,
+      "prompt": "What are the three characteristics of Heraclitus's view of reality?\n\n_____\n_____\nUnity of the _____",
+      "answerDisplay": "[Fire, Energy, Flux, Becoming], [Flux, Fire, Energy, Becoming], opposites",
+      "answers": [
+        "Fire, Energy, Flux, Becoming",
+        "Flux, Fire, Energy, Becoming",
+        "opposites"
+      ]
+    },
+    {
+      "id": "phil-e1-q14",
+      "shelf": "e1-intro",
+      "term": "Name the two pre-Socratic philosophers that influenced Plato.",
+      "definition": "Pythagoras, Parmenides, Parmenides, Pythagoras",
+      "page": "Exam 1, Question 14",
+      "exam": 1,
+      "prompt": "Name the two pre-Socratic philosophers that influenced Plato.\n\n_____\n_____",
+      "answerDisplay": "[Pythagoras, Parmenides], [Parmenides, Pythagoras]",
+      "answers": [
+        "Pythagoras, Parmenides",
+        "Parmenides, Pythagoras"
+      ]
+    },
+    {
+      "id": "phil-e1-q15",
+      "shelf": "e1-plato",
+      "term": "What are the dates of Plato's birth and death?",
+      "definition": "429, 4, 347",
+      "page": "Exam 1, Question 15",
+      "exam": 1,
+      "prompt": "What are the dates of Plato's birth and death?\n\nBirth: _____ B.C.\nDeath: _____ B.C.",
+      "answers": [
+        "429",
+        "4, 347"
+      ],
+      "answerDisplay": "429, [4, 347]"
+    },
+    {
+      "id": "phil-e1-q16",
+      "shelf": "e1-plato",
+      "term": "Who painted The School of Athens, in which Plato and Aristotle were featured as the central characters. [Hint: a Teenage Ninja Turtle]",
+      "definition": "Raphael",
+      "page": "Exam 1, Question 16",
+      "exam": 1,
+      "prompt": "Who painted The School of Athens, in which Plato and Aristotle were featured as the central characters. [Hint: a Teenage Ninja Turtle]\n\n_____",
+      "answers": [
+        "Raphael"
+      ]
+    },
+    {
+      "id": "phil-e1-q17",
+      "shelf": "e1-plato",
+      "term": "Plato was born of what kind of family?",
+      "definition": "Aristocratic",
+      "page": "Exam 1, Question 17",
+      "exam": 1,
+      "prompt": "Plato was born of what kind of family?\n\n_____",
+      "answers": [
+        "Aristocratic"
+      ]
+    },
+    {
+      "id": "phil-e1-q18",
+      "shelf": "e1-plato",
+      "term": "What is the name of the school that Plato founded (in 387 BC)?",
+      "definition": "Academy",
+      "page": "Exam 1, Question 18",
+      "exam": 1,
+      "prompt": "What is the name of the school that Plato founded (in 387 BC)?\n\nThe _____.",
+      "answers": [
+        "Academy"
+      ]
+    },
+    {
+      "id": "phil-e1-q19",
+      "shelf": "e1-plato",
+      "term": "Plato taught that the phenomenal world is not \"real\" but a shadow. What is the name of his real world?",
+      "definition": "Ideal, Idea, Ideal Form, Form",
+      "page": "Exam 1, Question 19",
+      "exam": 1,
+      "prompt": "Plato taught that the phenomenal world is not \"real\" but a shadow. What is the name of his real world?\n\nThe world of the _____ (Note: please capitalize this word).",
+      "answers": [
+        "Ideal, Idea, Ideal Form, Form"
+      ]
+    },
+    {
+      "id": "phil-e1-q20",
+      "shelf": "e1-plato",
+      "term": "What is the name of the allegory that best describes Plato's philosophy?",
+      "definition": "cave",
+      "page": "Exam 1, Question 20",
+      "exam": 1,
+      "prompt": "What is the name of the allegory that best describes Plato's philosophy?\n\nThe allegory of the _____.",
+      "answers": [
+        "cave"
+      ]
+    },
+    {
+      "id": "phil-e1-q21",
+      "shelf": "e1-plato",
+      "term": "What is the Socratic Dialectic?",
+      "definition": "question/answer, question and answer, Maieutics, maieutics, midwifery, soul",
+      "page": "Exam 1, Question 21",
+      "exam": 1,
+      "prompt": "What is the Socratic Dialectic?\n\nA _____ mode of teaching.\nWhat is another name for this method?\n\nThe _____.\nWhat kind of knowledge does it assume?\n\nThe _____-knowledge.",
+      "answers": [
+        "question/answer, question and answer",
+        "Maieutics, maieutics, midwifery",
+        "soul"
+      ],
+      "answerDisplay": "[question/answer, question and answer], [Maieutics, maieutics, midwifery], soul"
+    },
+    {
+      "id": "phil-e1-q22",
+      "shelf": "e1-plato",
+      "term": "What are Plato's tripartite divisions of the soul? List them from the least important to the most important.",
+      "definition": "Emotion, Will, Intellect, Producers, Auxiliaries, Guardians",
+      "page": "Exam 1, Question 22",
+      "exam": 1,
+      "prompt": "What are Plato's tripartite divisions of the soul? List them from the least important to the most important.\n\n_____\n_____\n_____\nWhat are the corresponding functions within the government?\n\n_____ (farmers, craftsmen, merchants, etc.).\n_____ (warriors).\n_____ (philosopher-king).",
+      "answers": [
+        "Emotion",
+        "Will",
+        "Intellect",
+        "Producers",
+        "Auxiliaries",
+        "Guardians"
+      ]
+    },
+    {
+      "id": "phil-e1-q23",
+      "shelf": "e1-plato",
+      "term": "What conflict between the two disciplines of thought does the Apology of Socrates reflect?",
+      "definition": "rhetoric, appearance, Local",
+      "page": "Exam 1, Question 23",
+      "exam": 1,
+      "prompt": "What conflict between the two disciplines of thought does the Apology of Socrates reflect?\n\nThe conflict between philosophy and _____.\nThe discipline of philosophy affirms the substance/essence in reality. In contrast, what does the second discipline affirm?\n\nThe _____.\nPhilosophy also pursues universal knowledge. What kind of knowledge does the second discipline pursue?\n\n_____ knowledge.",
+      "answers": [
+        "rhetoric",
+        "appearance",
+        "Local"
+      ]
+    },
+    {
+      "id": "phil-e1-q24",
+      "shelf": "e1-plato",
+      "term": "What is \"death,\" according to Plato?",
+      "definition": "separation, cessation",
+      "page": "Exam 1, Question 24",
+      "exam": 1,
+      "prompt": "What is \"death,\" according to Plato?\n\n\"Death\" is a _____ of the soul from the body.\nAccording to the Bible (Genesis 1:17 and 3:6-8), what is death?\n\n\"Death\" is a permanent _____ of function.",
+      "answers": [
+        "separation",
+        "cessation"
+      ]
+    },
+    {
+      "id": "phil-e1-q25",
+      "shelf": "e1-plato",
+      "term": "Plato believed that our soul was immortal and preexisted before birth. What, then, is “knowledge”?",
+      "definition": "recollection, Craftsmen",
+      "page": "Exam 1, Question 25",
+      "exam": 1,
+      "prompt": "Plato believed that our soul was immortal and preexisted before birth. What, then, is “knowledge”?\n“Knowledge” is the soul’s _____ of the world of the Ideal.",
+      "answers": [
+        "recollection, Craftsmen"
+      ]
+    },
+    {
+      "id": "phil-e1-q26",
+      "shelf": "e1-plato",
+      "term": "•    Plato argued that our sense perception is inaccurate because what we see is constantly changing, whereas what is unseen is unchanging. Why, according to 1 Corinthians 4:16-18, is this wrong for the Christians?",
+      "definition": "outer, decaying, inner, renewed",
+      "page": "Exam 1, Question 26",
+      "exam": 1,
+      "prompt": "•    Plato argued that our sense perception is inaccurate because what we see is constantly changing, whereas what is unseen is unchanging. Why, according to 1 Corinthians 4:16-18, is this wrong for the Christians?\no    Because “our (visible) _____ man is _____, yet our (invisible) _____ man is being _____ day by day.”",
+      "answers": [
+        "outer",
+        "decaying",
+        "inner",
+        "renewed"
+      ]
+    },
+    {
+      "id": "phil-e1-q27",
+      "shelf": "e1-plato",
+      "term": "Why was Socrates' doctrine so dangerous to the Athenians?",
+      "definition": "philosopher",
+      "page": "Exam 1, Question 27",
+      "exam": 1,
+      "prompt": "Why was Socrates' doctrine so dangerous to the Athenians?\n\nHe was trying to create a new aristocracy, ruled by the _____-king.",
+      "answers": [
+        "philosopher"
+      ]
+    },
+    {
+      "id": "phil-e1-q28",
+      "shelf": "e1-aristotle",
+      "term": "What are the dates of Aristotle's birth and death?",
+      "definition": "384, 322",
+      "page": "Exam 1, Question 28",
+      "exam": 1,
+      "prompt": "What are the dates of Aristotle's birth and death?\n\nBirth: _____ B.C.\nDeath: _____ B.C.",
+      "answers": [
+        "384",
+        "322"
+      ]
+    },
+    {
+      "id": "phil-e1-q29",
+      "shelf": "e1-aristotle",
+      "term": "Aristotle was a student of _____ at his school, the _____.",
+      "definition": "Plato, Academy",
+      "page": "Exam 1, Question 29",
+      "exam": 1,
+      "prompt": "Aristotle was a student of _____ at his school, the _____.",
+      "answers": [
+        "Plato",
+        "Academy"
+      ]
+    },
+    {
+      "id": "phil-e1-q30",
+      "shelf": "e1-aristotle",
+      "term": "What is the name of the school Aristotle founded and taught?",
+      "definition": "Lyceum, Peripatetic",
+      "page": "Exam 1, Question 30",
+      "exam": 1,
+      "prompt": "What is the name of the school Aristotle founded and taught?\n\nThe _____.\nWhat is another name for this school, given because Aristotle taught his students while they walked together?\n\nThe _____ School.",
+      "answers": [
+        "Lyceum",
+        "Peripatetic"
+      ]
+    },
+    {
+      "id": "phil-e1-q31",
+      "shelf": "e1-aristotle",
+      "term": "Who was the most famous student of Aristotle?",
+      "definition": "Alexander the Great, Alexander",
+      "page": "Exam 1, Question 31",
+      "exam": 1,
+      "prompt": "Who was the most famous student of Aristotle?\n\n_____",
+      "answers": [
+        "Alexander the Great, Alexander"
+      ]
+    },
+    {
+      "id": "phil-e1-q32",
+      "shelf": "e1-aristotle",
+      "term": "What was the charge against Aristotle, which lead him to be exiled?",
+      "definition": "Impiety",
+      "page": "Exam 1, Question 32",
+      "exam": 1,
+      "prompt": "What was the charge against Aristotle, which lead him to be exiled?\n\n_____",
+      "answers": [
+        "Impiety"
+      ]
+    },
+    {
+      "id": "phil-e1-q33",
+      "shelf": "e1-aristotle",
+      "term": "What are the three disciplines within science of which Aristotle is the father?",
+      "definition": "Physics, Astronomy, Astronomy, Biology, Physics",
+      "page": "Exam 1, Question 33",
+      "exam": 1,
+      "prompt": "What are the three disciplines within science of which Aristotle is the father?\n\n_____\n_____\n_____",
+      "answerDisplay": "Physics, Astronomy, [Astronomy, Biology, Physics]",
+      "answers": [
+        "Physics",
+        "Astronomy",
+        "Astronomy, Biology, Physics"
+      ]
+    },
+    {
+      "id": "phil-e1-q34",
+      "shelf": "e1-aristotle",
+      "term": "What are the two forms of logic that Aristotle systematized?",
+      "definition": "Syllogism, Enthymeme, Enthymeme, Syllogism",
+      "page": "Exam 1, Question 34",
+      "exam": 1,
+      "prompt": "What are the two forms of logic that Aristotle systematized?\n\n_____\n_____",
+      "answerDisplay": "[Syllogism, Enthymeme], [Enthymeme, Syllogism]",
+      "answers": [
+        "Syllogism, Enthymeme",
+        "Enthymeme, Syllogism"
+      ]
+    },
+    {
+      "id": "phil-e1-q35",
+      "shelf": "e1-aristotle",
+      "term": "How does Aristotle define rhetoric?",
+      "definition": "probability",
+      "page": "Exam 1, Question 35",
+      "exam": 1,
+      "prompt": "How does Aristotle define rhetoric?\n\nThe laws of _____.",
+      "answers": [
+        "probability"
+      ]
+    },
+    {
+      "id": "phil-e1-q36",
+      "shelf": "e1-aristotle",
+      "term": "In his Poetics, what is the term Aristotle uses to describe the cleansing of emotion through the viewing of tragedy?",
+      "definition": "Catharsis",
+      "page": "Exam 1, Question 36",
+      "exam": 1,
+      "prompt": "In his Poetics, what is the term Aristotle uses to describe the cleansing of emotion through the viewing of tragedy?\n\n_____",
+      "answers": [
+        "Catharsis"
+      ]
+    },
+    {
+      "id": "phil-e1-q37",
+      "shelf": "e1-aristotle",
+      "term": "What is the principle of \"balance\"  that Aristotle describes in his Nicomachean Ethics?",
+      "definition": "Mean, mean",
+      "page": "Exam 1, Question 37",
+      "exam": 1,
+      "prompt": "What is the principle of \"balance\"  that Aristotle describes in his Nicomachean Ethics?\n\nThe Golden _____.",
+      "answers": [
+        "Mean, mean"
+      ]
+    },
+    {
+      "id": "phil-e1-q38",
+      "shelf": "e1-aristotle",
+      "term": "Complete Aristotle's famous saying:",
+      "definition": "political",
+      "page": "Exam 1, Question 38",
+      "exam": 1,
+      "prompt": "Complete Aristotle's famous saying:\n\n\"Man is, by nature, a _____ animal.\"",
+      "answers": [
+        "political"
+      ]
+    },
+    {
+      "id": "phil-e1-q39",
+      "shelf": "e1-aristotle",
+      "term": "Whereas Plato's starting point is in meditation and introspection (of his Ideal-Form), what is Aristotle's starting point?",
+      "definition": "sense",
+      "page": "Exam 1, Question 39",
+      "exam": 1,
+      "prompt": "Whereas Plato's starting point is in meditation and introspection (of his Ideal-Form), what is Aristotle's starting point?\n\nThe _____ perception.",
+      "answers": [
+        "sense"
+      ]
+    },
+    {
+      "id": "phil-e1-q40",
+      "shelf": "e1-aristotle",
+      "term": "Since everything has a cause, how does Aristotle explain the existence of the matter (or the material reality)?",
+      "definition": "eternal, Unmoved, unmoved",
+      "page": "Exam 1, Question 40",
+      "exam": 1,
+      "prompt": "Since everything has a cause, how does Aristotle explain the existence of the matter (or the material reality)?\n\nThe _____ existence of the matter.\nWhat is the term that Thomas Acquinas uses to explain God as the First Cause?\n\nThe _____ Mover.",
+      "answers": [
+        "eternal",
+        "Unmoved, unmoved"
+      ],
+      "answerDisplay": "eternal, [Unmoved, unmoved]"
+    },
+    {
+      "id": "phil-e1-q41",
+      "shelf": "e1-aristotle",
+      "term": "Name Aristotle's Four Causes.",
+      "definition": "Material, material, Formal, formal, Efficient, efficient, Final, final",
+      "page": "Exam 1, Question 41",
+      "exam": 1,
+      "prompt": "Name Aristotle's Four Causes.\n\nThe _____ Cause: the raw material (substratum) (e.g., wood).\nThe _____ or Essential Cause: the material with intention (e.g., a plan of a table).\nThe _____ Cause: an agent working on the material (e.g., a carpenter using wood to build a table).\nThe _____ Cause: the completed form (e.g., dining on the table).",
+      "answers": [
+        "Material, material",
+        "Formal, formal",
+        "Efficient, efficient",
+        "Final, final"
+      ],
+      "answerDisplay": "[Material, material], [Formal, formal], [Efficient, efficient], [Final, final]"
+    },
+    {
+      "id": "phil-e1-q42",
+      "shelf": "e1-epicurus",
+      "term": "What are the dates of Epicurus's birth and death?",
+      "definition": "341, 270",
+      "page": "Exam 1, Question 42",
+      "exam": 1,
+      "prompt": "What are the dates of Epicurus's birth and death?\n\nBirth: _____ B.C.\nDeath: _____ B.C.",
+      "answers": [
+        "341",
+        "270"
+      ]
+    },
+    {
+      "id": "phil-e1-q43",
+      "shelf": "e1-epicurus",
+      "term": "Which pre-Socratic philosopher and his what theory of nature/reality did Epicurus follow?",
+      "definition": "Democritus, atomic",
+      "page": "Exam 1, Question 43",
+      "exam": 1,
+      "prompt": "Which pre-Socratic philosopher and his what theory of nature/reality did Epicurus follow?\n\nEpicurus followed _____'s _____ theory of nature/reality.",
+      "answers": [
+        "Democritus",
+        "atomic"
+      ]
+    },
+    {
+      "id": "phil-e1-q44",
+      "shelf": "e1-epicurus",
+      "term": "What is the name of Epicurus's view that humans cease to exist at death?",
+      "definition": "annihilation, atheists",
+      "page": "Exam 1, Question 44",
+      "exam": 1,
+      "prompt": "What is the name of Epicurus's view that humans cease to exist at death?\n\nThe _____ism.\nThis view is similar to that of the 20th century scientific and liberal humanists except that, unlike Epicurus, they were all _____.",
+      "answers": [
+        "annihilation",
+        "atheists"
+      ]
+    },
+    {
+      "id": "phil-e1-q45",
+      "shelf": "e1-epicurus",
+      "term": "Epicurus's philosophy (Epicureanism) is called the _____, which defines good as _____ and evil as _____.",
+      "definition": "hedonism, pleasure, pain, prudence",
+      "page": "Exam 1, Question 45",
+      "exam": 1,
+      "prompt": "Epicurus's philosophy (Epicureanism) is called the _____, which defines good as _____ and evil as _____.\n\nHowever, unlike the modern-day Epicureanism, which engages in the indiscriminate pursuit of pleasure, it teaches _____ as the greatest good.",
+      "answers": [
+        "hedonism",
+        "pleasure",
+        "pain",
+        "prudence"
+      ]
+    },
+    {
+      "id": "phil-e1-q46",
+      "shelf": "e1-epicurus",
+      "term": "By what two philosophical processes was the Epicurean Paradox (i.e., the incompatibility between the existence of the god of goodness and the existence of evil) created?",
+      "definition": "essentialization, generic, historical, mercy and grace, grace and mercy, grace, mercy",
+      "page": "Exam 1, Question 46",
+      "exam": 1,
+      "prompt": "By what two philosophical processes was the Epicurean Paradox (i.e., the incompatibility between the existence of the god of goodness and the existence of evil) created?\n\nThe _____ of evil.\nPresenting the _____ solution, which leads to the paradox.\nIn contrast, the Bible gives the _____ explanations, by which the presence of evil shows God's  _____.",
+      "answerDisplay": "essentialization, generic, historical, [mercy and grace, grace and mercy, grace, mercy]",
+      "answers": [
+        "essentialization",
+        "generic",
+        "historical",
+        "mercy and grace, grace and mercy, grace, mercy"
+      ]
+    },
+    {
+      "id": "phil-e1-q47",
+      "shelf": "e1-stoics",
+      "term": "Name the founder of Stoicism.",
+      "definition": "Zeno",
+      "page": "Exam 1, Question 47",
+      "exam": 1,
+      "prompt": "Name the founder of Stoicism.\n_____ of Citium.",
+      "answers": [
+        "Zeno"
+      ]
+    },
+    {
+      "id": "phil-e1-q48",
+      "shelf": "e1-stoics",
+      "term": "Name the famous Stoic who was Emperor Nero's tutor and a younger brother of Gallio, the proconsul of Achaia.",
+      "definition": "Seneca",
+      "page": "Exam 1, Question 48",
+      "exam": 1,
+      "prompt": "Name the famous Stoic who was Emperor Nero's tutor and a younger brother of Gallio, the proconsul of Achaia.\n_____",
+      "answers": [
+        "Seneca"
+      ]
+    },
+    {
+      "id": "phil-e1-q49",
+      "shelf": "e1-stoics",
+      "term": "Name the famous Stoic who became a Roman emperor.",
+      "definition": "Marcus, Aurelius",
+      "page": "Exam 1, Question 49",
+      "exam": 1,
+      "prompt": "Name the famous Stoic who became a Roman emperor.\n_____ _____",
+      "answers": [
+        "Marcus",
+        "Aurelius"
+      ]
+    },
+    {
+      "id": "phil-e1-q50",
+      "shelf": "e1-stoics",
+      "term": "Stoics believed in the dualism/dichotomy of the _____ and the _____.",
+      "definition": "mind, body",
+      "page": "Exam 1, Question 50",
+      "exam": 1,
+      "prompt": "Stoics believed in the dualism/dichotomy of the _____ and the _____.",
+      "answers": [
+        "mind",
+        "body"
+      ]
+    },
+    {
+      "id": "phil-e1-q51",
+      "shelf": "e1-stoics",
+      "term": "What kind of logic did Stoic Chrysippus teach?",
+      "definition": "Propositional, Analytic",
+      "page": "Exam 1, Question 51",
+      "exam": 1,
+      "prompt": "What kind of logic did Stoic Chrysippus teach?\n_____ Logic.\nHe was a forerunner of what philosophy?\nThe 20th-century _____ Philosophy.",
+      "answers": [
+        "Propositional",
+        "Analytic"
+      ]
+    },
+    {
+      "id": "phil-e1-q52",
+      "shelf": "e1-stoics",
+      "term": "What did Stoic ethics emphasize?",
+      "definition": "rational, self, mastery",
+      "page": "Exam 1, Question 52",
+      "exam": 1,
+      "prompt": "What did Stoic ethics emphasize?\nVirtue as _____ living and _____-_____",
+      "answers": [
+        "rational",
+        "self",
+        "mastery"
+      ]
+    },
+    {
+      "id": "phil-e2-q01",
+      "shelf": "e2-descartes",
+      "term": "What are the dates of Descartes's birth and death?",
+      "definition": "1596, 1650",
+      "page": "Exam 2, Question 1",
+      "exam": 2,
+      "prompt": "What are the dates of Descartes's birth and death?\n\nBirth: _____ A.D.\nDeath: _____ A.D.",
+      "answers": [
+        "1596",
+        "1650"
+      ]
+    },
+    {
+      "id": "phil-e2-q02",
+      "shelf": "e2-descartes",
+      "term": "By whom was Descartes educated?",
+      "definition": "Jesuits, Scholasticism, Aristotle",
+      "page": "Exam 2, Question 2",
+      "exam": 2,
+      "prompt": "By whom was Descartes educated?\n\nHe was educated by the _____.\nWhat is the name of the medieval educational system did this group practice?\n\nThe _____.\nName the ancient Greek philosopher on whose philosophy this system is based.\n\n_____.",
+      "answers": [
+        "Jesuits",
+        "Scholasticism",
+        "Aristotle"
+      ]
+    },
+    {
+      "id": "phil-e2-q03",
+      "shelf": "e2-descartes",
+      "term": "Descartes was regarded as the father of three disciplines. What are they?",
+      "definition": "philosophy, science, geometry",
+      "page": "Exam 2, Question 3",
+      "exam": 2,
+      "prompt": "Descartes was regarded as the father of three disciplines. What are they?\n\nModern _____.\nModern _____.\nAnalytic _____.",
+      "answers": [
+        "philosophy",
+        "science",
+        "geometry"
+      ]
+    },
+    {
+      "id": "phil-e2-q04",
+      "shelf": "e2-descartes",
+      "term": "What is the name of the process by which Descartes tried to establish the indubitable foundation of philosophy?",
+      "definition": "skepticism",
+      "page": "Exam 2, Question 4",
+      "exam": 2,
+      "prompt": "What is the name of the process by which Descartes tried to establish the indubitable foundation of philosophy?\n\nThe methodological _____.",
+      "answers": [
+        "skepticism"
+      ]
+    },
+    {
+      "id": "phil-e2-q05",
+      "shelf": "e2-descartes",
+      "term": "What is the English translation of the Latin phrase, cogito, ergo sum.",
+      "definition": "I, think, I, am",
+      "page": "Exam 2, Question 5",
+      "exam": 2,
+      "prompt": "What is the English translation of the Latin phrase, cogito, ergo sum.\n\n_____ _____, therefore, _____ _____.",
+      "answers": [
+        "I",
+        "think",
+        "I",
+        "am"
+      ]
+    },
+    {
+      "id": "phil-e2-q06",
+      "shelf": "e2-descartes",
+      "term": "By the above phrase, what did Descartes believe to be the indubitable foundation of philosophy?",
+      "definition": "Thinking, mind, body",
+      "page": "Exam 2, Question 6",
+      "exam": 2,
+      "prompt": "By the above phrase, what did Descartes believe to be the indubitable foundation of philosophy?\n\n_____.\nWhat kind of dichotomy did he establish through this?\n\nThe _____-_____ dichotomy.",
+      "answers": [
+        "Thinking",
+        "mind",
+        "body"
+      ]
+    },
+    {
+      "id": "phil-e2-q07",
+      "shelf": "e2-descartes",
+      "term": "What logical reasoning process did Descartes propose in science and the argument for the existence of God?",
+      "definition": "deductive",
+      "page": "Exam 2, Question 7",
+      "exam": 2,
+      "prompt": "What logical reasoning process did Descartes propose in science and the argument for the existence of God?\n\nThe _____ method/reasoning.",
+      "answers": [
+        "deductive"
+      ]
+    },
+    {
+      "id": "phil-e2-q08",
+      "shelf": "e2-descartes",
+      "term": "Name the philosopher that said Descartes failed to question his material, physical, and economic condition?",
+      "definition": "Marx, Karl Marx, language, Freud, Sigmund Freud, existence",
+      "page": "Exam 2, Question 8",
+      "exam": 2,
+      "prompt": "Name the philosopher that said Descartes failed to question his material, physical, and economic condition?\n\n_____.\nWhat did Nietzsche say that Descartes failed to question?\n\nThe _____.\nWho said that Descartes failed to question the presence of the unconscious?\n\n_____.\nWhat did Heidegger and Sartre say that Descartes failed to question?\n\nThe human _____.",
+      "answerDisplay": "[Marx, Karl Marx], language, [Freud, Sigmund Freud], existence",
+      "answers": [
+        "Marx, Karl Marx",
+        "language",
+        "Freud, Sigmund Freud",
+        "existence"
+      ]
+    },
+    {
+      "id": "phil-e2-q09",
+      "shelf": "e2-locke",
+      "term": "What are the dates of John Locke's birth and death?",
+      "definition": "1632, 1704",
+      "page": "Exam 2, Question 9",
+      "exam": 2,
+      "prompt": "What are the dates of John Locke's birth and death?\n\nBirth: _____ A.D.\nDeath: _____ A.D.",
+      "answers": [
+        "1632",
+        "1704"
+      ]
+    },
+    {
+      "id": "phil-e2-q10",
+      "shelf": "e2-locke",
+      "term": "What was Locke's religious upbringing?",
+      "definition": "Puritan, medicine",
+      "page": "Exam 2, Question 10",
+      "exam": 2,
+      "prompt": "What was Locke's religious upbringing?\n\nHe was raised as a _____.\nWhat was his occupation?\n\nHe practiced _____.",
+      "answers": [
+        "Puritan",
+        "medicine"
+      ]
+    },
+    {
+      "id": "phil-e2-q11",
+      "shelf": "e2-locke",
+      "term": "Which discipline of philosophy does Locke's An Essay Concerning Human Understanding address?",
+      "definition": "Epistemology, Political",
+      "page": "Exam 2, Question 11",
+      "exam": 2,
+      "prompt": "Which discipline of philosophy does Locke's An Essay Concerning Human Understanding address?\n\n_____.\nWhich one does his Two Treaties on Civil Government address?\n\n_____ philosophy.",
+      "answers": [
+        "Epistemology",
+        "Political"
+      ]
+    },
+    {
+      "id": "phil-e2-q12",
+      "shelf": "e2-locke",
+      "term": "What is the Latin phrase that illustrates Locke's view on the state of the human mind at birth?",
+      "definition": "Tabula, rasa, blank",
+      "page": "Exam 2, Question 12",
+      "exam": 2,
+      "prompt": "What is the Latin phrase that illustrates Locke's view on the state of the human mind at birth?\n\n_____ _____.\nWhat does this phrase mean?\n\nIt means that the mind is a _____ slate at birth.",
+      "answers": [
+        "Tabula",
+        "rasa",
+        "blank"
+      ]
+    },
+    {
+      "id": "phil-e2-q13",
+      "shelf": "e2-locke",
+      "term": "John Locke was regarded as the father of the British what?",
+      "definition": "Empiricism, oligarchy, liberal, democracy, communism",
+      "page": "Exam 2, Question 13",
+      "exam": 2,
+      "prompt": "John Locke was regarded as the father of the British what?\n\nThe British _____.\nHe, along with Aristotle and Marx, was also regarded as one of the three most influential political philosophers in history. Name the respective political systems that either they influenced or proposed.\n\nAristotle: the medieval _____.\nLocke: the _____ _____.\nMarx: the _____.",
+      "answers": [
+        "Empiricism",
+        "oligarchy",
+        "liberal",
+        "democracy",
+        "communism"
+      ]
+    },
+    {
+      "id": "phil-e2-q14",
+      "shelf": "e2-locke",
+      "term": "By emphasizing the primacy of sense perceptions, what kind of logical reasoning process did Locke promote?",
+      "definition": "inductive",
+      "page": "Exam 2, Question 14",
+      "exam": 2,
+      "prompt": "By emphasizing the primacy of sense perceptions, what kind of logical reasoning process did Locke promote?\n\nthe _____ reasoning.",
+      "answers": [
+        "inductive"
+      ]
+    },
+    {
+      "id": "phil-e2-q15",
+      "shelf": "e2-locke",
+      "term": "What are Locke's three arguments against the Cartesian Cogito?",
+      "definition": "Self-awareness, Children, observation",
+      "page": "Exam 2, Question 15",
+      "exam": 2,
+      "prompt": "What are Locke's three arguments against the Cartesian Cogito?\n\n_____ must come from somewhere.\n_____ and mentally disabled people don't have it.\nIt is contrary to _____.",
+      "answers": [
+        "Self-awareness",
+        "Children",
+        "observation"
+      ]
+    },
+    {
+      "id": "phil-e2-q16",
+      "shelf": "e2-locke",
+      "term": "Locke believed that the reality is _____ apart from sense perceptions.",
+      "definition": "unreachable",
+      "page": "Exam 2, Question 16",
+      "exam": 2,
+      "prompt": "Locke believed that the reality is _____ apart from sense perceptions.",
+      "answers": [
+        "unreachable"
+      ]
+    },
+    {
+      "id": "phil-e2-q17",
+      "shelf": "e2-locke",
+      "term": "According to Locke, what are the two types of essences?",
+      "definition": "real, nominal",
+      "page": "Exam 2, Question 17",
+      "exam": 2,
+      "prompt": "According to Locke, what are the two types of essences?\n\nThe _____ essence: the \"thing in itself.\"\nThe _____ essence: the abstraction through naming.",
+      "answers": [
+        "real",
+        "nominal"
+      ]
+    },
+    {
+      "id": "phil-e2-q18",
+      "shelf": "e2-locke",
+      "term": "According to Locke, what are the two types of qualities in the objects?",
+      "definition": "objective, subjective",
+      "page": "Exam 2, Question 18",
+      "exam": 2,
+      "prompt": "According to Locke, what are the two types of qualities in the objects?\n\nThe primary (or, _____) qualities, e.g., solidity, extension, figure, etc.\nThe secondary (or, _____) qualities, e.g., colors, sounds, tastes, etc.",
+      "answers": [
+        "objective",
+        "subjective"
+      ]
+    },
+    {
+      "id": "phil-e2-q19",
+      "shelf": "e2-locke",
+      "term": "What are the three social implications of the Lockean thought?",
+      "definition": "egalitarianism, education, Toleration",
+      "page": "Exam 2, Question 19",
+      "exam": 2,
+      "prompt": "What are the three social implications of the Lockean thought?\n\nThe _____: i.e., the idea that children are born equal, but the society shapes and forms who they are.\nThe importance of _____.\n_____: i.e., the view of how we treat one another based on the fact that knowledge does not give us certainty but a working probability.",
+      "answers": [
+        "egalitarianism",
+        "education",
+        "Toleration"
+      ]
+    },
+    {
+      "id": "phil-e2-q20",
+      "shelf": "e2-kant",
+      "term": "Give the dates of Kant's birth and death.",
+      "definition": "1724, 1804",
+      "page": "Exam 2, Question 20",
+      "exam": 2,
+      "prompt": "Give the dates of Kant's birth and death.\n\nBirth: _____ A.D.\nDeath: _____ A.D.",
+      "answers": [
+        "1724",
+        "1804"
+      ]
+    },
+    {
+      "id": "phil-e2-q21",
+      "shelf": "e2-kant",
+      "term": "Other than Christian Wolff, who are the other two thinkers Kant studied at the University of Königsberg?",
+      "definition": "Leibniz, Gottfried Leibniz, Newton, Isaac Newton",
+      "page": "Exam 2, Question 21",
+      "exam": 2,
+      "answerDisplay": "[Leibniz, Gottfried Leibniz], [Newton, Isaac Newton]",
+      "prompt": "Other than Christian Wolff, who are the other two thinkers Kant studied at the University of Königsberg?\n\n_____: an Enlightenment logician and mathematician.\n_____: a scientist known for the discovery of natural laws.",
+      "answers": [
+        "Leibniz, Gottfried Leibniz",
+        "Newton, Isaac Newton"
+      ]
+    },
+    {
+      "id": "phil-e2-q22",
+      "shelf": "e2-kant",
+      "term": "Who was Kant's renowned colleague at the University of Königsberg that introduced him to a philosopher's work that awakened him from his \"dogmatic slumber\"?",
+      "definition": "Hamann, Johann Georg Hamann, Herder, Johann Gottfried Herder",
+      "page": "Exam 2, Question 22",
+      "exam": 2,
+      "prompt": "Who was Kant's renowned colleague at the University of Königsberg that introduced him to a philosopher's work that awakened him from his \"dogmatic slumber\"?\n\n_____.\nWho was Kant's most celebrated student, who founded the \"Storm and Stress\" (Sturm und Drung) movement?\n\n_____.",
+      "answers": [
+        "Hamann, Johann Georg Hamann",
+        "Herder, Johann Gottfried Herder"
+      ],
+      "answerDisplay": "[Hamann, Johann Georg Hamann], [Herder, Johann Gottfried Herder]"
+    },
+    {
+      "id": "phil-e2-q23",
+      "shelf": "e2-kant",
+      "term": "Name Kant's \"three Critiques\" in their chronological order.",
+      "definition": "Pure, Practical, Judgment, Judgement",
+      "page": "Exam 2, Question 23",
+      "exam": 2,
+      "prompt": "Name Kant's \"three Critiques\" in their chronological order.\n\nCritique of _____ Reason.\nCritique of _____ Reason.\nCritique of _____.",
+      "answerDisplay": "Pure, Practical, [Judgment, Judgement]",
+      "answers": [
+        "Pure",
+        "Practical",
+        "Judgment, Judgement"
+      ]
+    },
+    {
+      "id": "phil-e2-q24",
+      "shelf": "e2-kant",
+      "term": "Whose writings awakened Kant from his \"dogmatic slumber\"?",
+      "definition": "Hume, Hume's, Causation, Berkeley, George Berkeley",
+      "page": "Exam 2, Question 24",
+      "exam": 2,
+      "prompt": "Whose writings awakened Kant from his \"dogmatic slumber\"?\n\n_____.\nBy regarding the subject as a series of sense perceptions, what did this writer consider as an illusion?\n\n_____.\nWhat is the name of this writer's predecessor that viewed that the object does not exist independently of the subject, but since God is the omnipresent seer, the object exists?\n\n_____.",
+      "answerDisplay": "[Hume, Hume's], Causation, [Berkeley, George Berkeley]",
+      "answers": [
+        "Hume, Hume's",
+        "Causation",
+        "Berkeley, George Berkeley"
+      ]
+    },
+    {
+      "id": "phil-e2-q25",
+      "shelf": "e2-kant",
+      "term": "What is Kant's name for the objective world beyond our reach (which he also calls \"thing-in-itself\")?",
+      "definition": "Noumenon, Noumena, Phenomenon, Phenomena",
+      "page": "Exam 2, Question 25",
+      "exam": 2,
+      "prompt": "What is Kant's name for the objective world beyond our reach (which he also calls \"thing-in-itself\")?\n\n_____.\nWhat is his name for the subject-dependent world?\n\n_____.",
+      "answerDisplay": "[Noumenon, Noumena], [Phenomenon, Phenomena]",
+      "answers": [
+        "Noumenon, Noumena",
+        "Phenomenon, Phenomena"
+      ]
+    },
+    {
+      "id": "phil-e2-q26",
+      "shelf": "e2-kant",
+      "term": "What is the Latin phrase Kant uses to describe the pre-existing mental framework through which our sense perception is filtered?",
+      "definition": "a, priori",
+      "page": "Exam 2, Question 26",
+      "exam": 2,
+      "prompt": "What is the Latin phrase Kant uses to describe the pre-existing mental framework through which our sense perception is filtered?\n\n_____ _____.",
+      "answers": [
+        "a",
+        "priori"
+      ]
+    },
+    {
+      "id": "phil-e2-q27",
+      "shelf": "e2-kant",
+      "term": "What are some main categories through which our sense perceptions are filtered?",
+      "definition": "Time, Space, Causation, Space, Causation, Time, Causation, Time, Space",
+      "page": "Exam 2, Question 27",
+      "exam": 2,
+      "prompt": "What are some main categories through which our sense perceptions are filtered?\n\n_____.\n_____.\n_____.",
+      "answerDisplay": "[Time, Space, Causation], [Space, Causation, Time], [Causation, Time, Space]",
+      "answers": [
+        "Time, Space, Causation",
+        "Space, Causation, Time",
+        "Causation, Time, Space"
+      ]
+    },
+    {
+      "id": "phil-e2-q28",
+      "shelf": "e2-kant",
+      "term": "What is the phrase that Kant uses to describe his philosophy?",
+      "definition": "Transcendental, idealism",
+      "page": "Exam 2, Question 28",
+      "exam": 2,
+      "prompt": "What is the phrase that Kant uses to describe his philosophy?\n\n_____ _____",
+      "answers": [
+        "Transcendental",
+        "idealism"
+      ]
+    },
+    {
+      "id": "phil-e2-q29",
+      "shelf": "e2-kant",
+      "term": "What is the name of the absolute and unconditional ethical imperative Kant believes we innately possess?",
+      "definition": "Categorical, Hypothetical",
+      "page": "Exam 2, Question 29",
+      "exam": 2,
+      "prompt": "What is the name of the absolute and unconditional ethical imperative Kant believes we innately possess?\n\n_____ imperative.\nIn contrast, what is the name of the contingent and utilitarian ethical imperative Kant believes we acquire through experience?\n\n_____ imperative.",
+      "answers": [
+        "Categorical",
+        "Hypothetical"
+      ]
+    },
+    {
+      "id": "phil-e2-q30",
+      "shelf": "e2-kant",
+      "term": "Kant's view of religion is that the _____ world is governed by physical laws and deterministic, whereas the _____ world is unknowable, where human _____ _____ takes place, and where God belongs.",
+      "definition": "phenomenal, noumenal, free, will, provable, disprovable, faith",
+      "page": "Exam 2, Question 30",
+      "exam": 2,
+      "prompt": "Kant's view of religion is that the _____ world is governed by physical laws and deterministic, whereas the _____ world is unknowable, where human _____ _____ takes place, and where God belongs.\n\nTherefore, God's existence is not _____ or _____. It requires _____ to believe in God, not reason.",
+      "answers": [
+        "phenomenal",
+        "noumenal",
+        "free",
+        "will",
+        "provable",
+        "disprovable",
+        "faith"
+      ]
+    },
+    {
+      "id": "phil-e2-q31",
+      "shelf": "e2-nietzsche",
+      "term": "What are the dates of Nietzsche's birth and death?",
+      "definition": "1844, 1900",
+      "page": "Exam 2, Question 31",
+      "exam": 2,
+      "prompt": "What are the dates of Nietzsche's birth and death?\n\nBirth: _____ A.D.\nDeath: _____ A.D.",
+      "answers": [
+        "1844",
+        "1900"
+      ]
+    },
+    {
+      "id": "phil-e2-q32",
+      "shelf": "e2-nietzsche",
+      "term": "What is the name of Nietzsche's first book, in which he argued that the ancient Greeks were attempting to reconcile the Apollonian and the Dionysian elements in their life?",
+      "definition": "Birth, Tragedy",
+      "page": "Exam 2, Question 32",
+      "exam": 2,
+      "prompt": "What is the name of Nietzsche's first book, in which he argued that the ancient Greeks were attempting to reconcile the Apollonian and the Dionysian elements in their life?\n\nThe _____ of _____.",
+      "answers": [
+        "Birth",
+        "Tragedy"
+      ]
+    },
+    {
+      "id": "phil-e2-q33",
+      "shelf": "e2-nietzsche",
+      "term": "What is the name of the theological school that originated Higher Criticism, which Nietzsche attacks in his Anti-Christ as the representative of rationalistic Christianity?",
+      "definition": "Tubingen, Tuebingen, Tübingen",
+      "page": "Exam 2, Question 33",
+      "exam": 2,
+      "prompt": "What is the name of the theological school that originated Higher Criticism, which Nietzsche attacks in his Anti-Christ as the representative of rationalistic Christianity?\n\n_____ School of Theology",
+      "answers": [
+        "Tubingen, Tuebingen, Tübingen"
+      ]
+    },
+    {
+      "id": "phil-e2-q34",
+      "shelf": "e2-nietzsche",
+      "term": "When Nietzsche proclaims the death of God, he calls not for the death of the God of the Bible, but what God?",
+      "definition": "philosophers, philosopher, Thing, itself, Being, reason, rationality",
+      "page": "Exam 2, Question 34",
+      "exam": 2,
+      "prompt": "When Nietzsche proclaims the death of God, he calls not for the death of the God of the Bible, but what God?\n\nGod of the _____.\nWhat is the Kantian term for this \"God\"?\n\n\"_____-in-_____.\"\nWhat is the Parmenidean term for this \"God\"?\n\n_____.\nWhat does Nietzsche say is the instrument of the murder?\n\nHuman _____.",
+      "answerDisplay": "[philosophers, philosopher], Thing, itself, Being, [reason, rationality]",
+      "answers": [
+        "philosophers, philosopher",
+        "Thing",
+        "itself",
+        "Being",
+        "reason, rationality"
+      ]
+    },
+    {
+      "id": "phil-e2-q35",
+      "shelf": "e2-nietzsche",
+      "term": "What is the nature of \"pity\" that characterizes rationalistic Christianity?",
+      "definition": "change",
+      "page": "Exam 2, Question 35",
+      "exam": 2,
+      "prompt": "What is the nature of \"pity\" that characterizes rationalistic Christianity?\n\nIt harbors a sense of misery without a desire to _____.",
+      "answers": [
+        "change"
+      ]
+    },
+    {
+      "id": "phil-e2-q36",
+      "shelf": "e2-nietzsche",
+      "term": "List the four characteristics of Nietzsche's \"slave morality.\"",
+      "definition": "Herd, Utilitarian, Negative, Weak, Negative, Weak, Utilitarian, Weak, Utilitarian, Negative",
+      "page": "Exam 2, Question 36",
+      "exam": 2,
+      "prompt": "List the four characteristics of Nietzsche's \"slave morality.\"\n\n_____ morality\n_____\n_____\n_____",
+      "answerDisplay": "Herd, [Utilitarian, Negative, Weak], [Negative, Weak, Utilitarian], [Weak, Utilitarian, Negative]",
+      "answers": [
+        "Herd",
+        "Utilitarian, Negative, Weak",
+        "Negative, Weak, Utilitarian",
+        "Weak, Utilitarian, Negative"
+      ]
+    },
+    {
+      "id": "phil-e2-q37",
+      "shelf": "e2-nietzsche",
+      "term": "What is the French term Nietzsche uses to describe slave morality, which is equivalent to the biblical notion of guilt, fear, and shame?",
+      "definition": "Ressentiment",
+      "page": "Exam 2, Question 37",
+      "exam": 2,
+      "prompt": "What is the French term Nietzsche uses to describe slave morality, which is equivalent to the biblical notion of guilt, fear, and shame?\n\n_____",
+      "answers": [
+        "Ressentiment"
+      ]
+    },
+    {
+      "id": "phil-e2-q38",
+      "shelf": "e2-nietzsche",
+      "term": "What is the name of the group of men that are characterized by contempt and complacency?",
+      "definition": "last",
+      "page": "Exam 2, Question 38",
+      "exam": 2,
+      "prompt": "What is the name of the group of men that are characterized by contempt and complacency?\n\nThe _____ men.",
+      "answers": [
+        "last"
+      ]
+    },
+    {
+      "id": "phil-e2-q39",
+      "shelf": "e2-nietzsche",
+      "term": "What is Nietzsche's idea that life is nothing but an endless, repetitious cycle of the same events?",
+      "definition": "return",
+      "page": "Exam 2, Question 39",
+      "exam": 2,
+      "prompt": "What is Nietzsche's idea that life is nothing but an endless, repetitious cycle of the same events?\n\nThe eternal _____ of the same.",
+      "answers": [
+        "return"
+      ]
+    },
+    {
+      "id": "phil-e2-q40",
+      "shelf": "e2-nietzsche",
+      "term": "List the three characteristics of \"master-morality.\"",
+      "definition": "Noble, Affirmative, creating, value, Affirmative, Noble",
+      "page": "Exam 2, Question 40",
+      "exam": 2,
+      "prompt": "List the three characteristics of \"master-morality.\"\n\n_____\nValue-_____\n_____",
+      "answerDisplay": "[Noble, Affirmative], [creating, value], [Affirmative, Noble]",
+      "answers": [
+        "Noble, Affirmative",
+        "creating, value",
+        "Affirmative, Noble"
+      ]
+    },
+    {
+      "id": "phil-e2-q41",
+      "shelf": "e2-nietzsche",
+      "term": "What is Nietzsche's name for the force that overcomes slave-morality through trans-valuation?",
+      "definition": "will, power",
+      "page": "Exam 2, Question 41",
+      "exam": 2,
+      "prompt": "What is Nietzsche's name for the force that overcomes slave-morality through trans-valuation?\n\nThe _____ to _____.",
+      "answers": [
+        "will",
+        "power"
+      ]
+    },
+    {
+      "id": "phil-e2-q42",
+      "shelf": "e2-nietzsche",
+      "term": "What is Nietzsche's name for one that is characterized by the above force and able to overcome slave-morality?",
+      "definition": "overman, Übermensch",
+      "page": "Exam 2, Question 42",
+      "exam": 2,
+      "prompt": "What is Nietzsche's name for one that is characterized by the above force and able to overcome slave-morality?\n\nThe _____.",
+      "answers": [
+        "overman, Übermensch"
+      ]
+    },
+    {
+      "id": "phil-e3-q01",
+      "shelf": "e3-husserl",
+      "term": "What are the dates of Husserl's birth and death?",
+      "definition": "1859, 1938",
+      "page": "Exam 3, Question 1",
+      "exam": 3,
+      "prompt": "What are the dates of Husserl's birth and death?\n\nBirth: _____ A.D.\nDeath: _____ A.D.",
+      "answers": [
+        "1859",
+        "1938"
+      ]
+    },
+    {
+      "id": "phil-e3-q02",
+      "shelf": "e3-husserl",
+      "term": "What are the names of Husserl's important works?",
+      "definition": "Logical, Ideas, Phenomenology, Crisis",
+      "page": "Exam 3, Question 2",
+      "exam": 3,
+      "prompt": "What are the names of Husserl's important works?\n\n_____ Investigations (1900/1901)\n_____: General Introduction to Pure _____ (1913)\nThe _____ of European Sciences (1936)",
+      "answers": [
+        "Logical",
+        "Ideas",
+        "Phenomenology",
+        "Crisis"
+      ]
+    },
+    {
+      "id": "phil-e3-q03",
+      "shelf": "e3-husserl",
+      "term": "What is the name of Husserl's student when he taught at the University of Freiburg, who eventually became one of the founders of Logical Positivism?",
+      "definition": "Carnap, Heidegger",
+      "page": "Exam 3, Question 3",
+      "exam": 3,
+      "prompt": "What is the name of Husserl's student when he taught at the University of Freiburg, who eventually became one of the founders of Logical Positivism?\n\nRudolf _____\nWhat is the name of another student, who eventually succeeded him to become the Rector of Philosophy there?\n\nMartin _____",
+      "answers": [
+        "Carnap",
+        "Heidegger"
+      ]
+    },
+    {
+      "id": "phil-e3-q04",
+      "shelf": "e3-husserl",
+      "term": "Define \"phenomenology\"?",
+      "definition": "conscious, experience, Kantian, independent, Empiricism, Positivism, consciousness, reduction",
+      "page": "Exam 3, Question 4",
+      "exam": 3,
+      "prompt": "Define \"phenomenology\"?\n\n\"A study of _____ human _____.\"\nPhenomenology rejects the two views of reality. What are they?\n\nThe _____ thing-in-itself.\nThe _____ existence of an object.\nName the two philosophical positions that hold the latter view of reality.\n\n_____\nScience (_____)\nInstead, phenomenology asserts the givenness of what?\n\nAn object to _____.\nWhat is the process by which Husserl attempts to arrive at this?\n\nThe process of phenomenological _____.",
+      "answers": [
+        "conscious",
+        "experience",
+        "Kantian",
+        "independent",
+        "Empiricism",
+        "Positivism",
+        "consciousness",
+        "reduction"
+      ]
+    },
+    {
+      "id": "phil-e3-q05",
+      "shelf": "e3-husserl",
+      "term": "What is Husserl's term for separating empirical intuitions (or experiences) from the philosophical inquiry?",
+      "definition": "Bracketing, consciousness, phenomena, Ego, Suspension",
+      "page": "Exam 3, Question 5",
+      "exam": 3,
+      "prompt": "What is Husserl's term for separating empirical intuitions (or experiences) from the philosophical inquiry?\n\n_____\nAt what does he aim to arrive by doing this?\n\nPure _____\nPure _____\nPure _____\nWhat does Husserl mean by Epoché ἐποχή in the above process?\n\n_____ of the judgment (that comes with the “natural standpoint/attitude”).",
+      "answers": [
+        "Bracketing",
+        "consciousness",
+        "phenomena",
+        "Ego",
+        "Suspension"
+      ]
+    },
+    {
+      "id": "phil-e3-q06",
+      "shelf": "e3-husserl",
+      "term": "What is Husserl's name for consciousness being directed to something by the Ego?",
+      "definition": "Intentionality, Noesis, Noema",
+      "page": "Exam 3, Question 6",
+      "exam": 3,
+      "prompt": "What is Husserl's name for consciousness being directed to something by the Ego?\n\n_____.\nWhat is his name for mental acts such as thinking, believing, and imagining?\n\n_____.\nWhat is his name for the objects of the above acts?\n\n_____.",
+      "answers": [
+        "Intentionality",
+        "Noesis",
+        "Noema"
+      ]
+    },
+    {
+      "id": "phil-e3-q07",
+      "shelf": "e3-husserl",
+      "term": "In his later work, what did Husserl come to believe that preceded the (transcendental) subject?",
+      "definition": "lifeworld",
+      "page": "Exam 3, Question 7",
+      "exam": 3,
+      "prompt": "In his later work, what did Husserl come to believe that preceded the (transcendental) subject?\n\nThe _____.",
+      "answers": [
+        "lifeworld"
+      ]
+    },
+    {
+      "id": "phil-e3-q08",
+      "shelf": "e3-husserl",
+      "term": "In his application of Husserl to literary hermeneutics, what are the terms E. D. Hirsch used to describe the below?",
+      "definition": "meaning, significance",
+      "page": "Exam 3, Question 8",
+      "exam": 3,
+      "prompt": "In his application of Husserl to literary hermeneutics, what are the terms E. D. Hirsch used to describe the below?\n\nThe element that is certain and unchanging, and reflects the authorial intent: the _____.\nThe element that is personal and contingent: the _____.",
+      "answers": [
+        "meaning",
+        "significance"
+      ]
+    },
+    {
+      "id": "phil-e3-q09",
+      "shelf": "e3-heidegger",
+      "term": "What are the dates of Heidegger's birth and death?",
+      "definition": "1889, 1976",
+      "page": "Exam 3, Question 9",
+      "exam": 3,
+      "prompt": "What are the dates of Heidegger's birth and death?\n\nBirth: _____ A.D.\nDeath: _____ A.D.",
+      "answers": [
+        "1889",
+        "1976"
+      ]
+    },
+    {
+      "id": "phil-e3-q10",
+      "shelf": "e3-heidegger",
+      "term": "Name Heidegger's two colleagues (both of whom taught theology) at the University of Marburg.",
+      "definition": "Bultmann, Tillech, Gadamer, Arendt",
+      "page": "Exam 3, Question 10",
+      "exam": 3,
+      "prompt": "Name Heidegger's two colleagues (both of whom taught theology) at the University of Marburg.\n\nRudolf _____.\nPaul _____.\nName his two students.\n\nHans-Georg _____.\nHannah _____.",
+      "answers": [
+        "Bultmann",
+        "Tillech",
+        "Gadamer",
+        "Arendt"
+      ]
+    },
+    {
+      "id": "phil-e3-q11",
+      "shelf": "e3-heidegger",
+      "term": "What is the name of Heidegger's most famous work that he published in 1927?",
+      "definition": "Being, Time",
+      "page": "Exam 3, Question 11",
+      "exam": 3,
+      "prompt": "What is the name of Heidegger's most famous work that he published in 1927?\n\n_____ and _____.",
+      "answers": [
+        "Being",
+        "Time"
+      ]
+    },
+    {
+      "id": "phil-e3-q12",
+      "shelf": "e3-heidegger",
+      "term": "What characteristic of \"Being\" does Heidegger reject?",
+      "definition": "transcendence, immanent, contingent, singular",
+      "page": "Exam 3, Question 12",
+      "exam": 3,
+      "prompt": "What characteristic of \"Being\" does Heidegger reject?\n\nHe rejects the _____ of Being.\nInstead, Being to him is what?\n\nBeing is _____, _____, and _____.",
+      "answers": [
+        "transcendence",
+        "immanent",
+        "contingent",
+        "singular"
+      ]
+    },
+    {
+      "id": "phil-e3-q13",
+      "shelf": "e3-heidegger",
+      "term": "What is the German word Heidegger uses to refer to our temporal existence?",
+      "definition": "Dasein, being, there",
+      "page": "Exam 3, Question 13",
+      "exam": 3,
+      "prompt": "What is the German word Heidegger uses to refer to our temporal existence?\n\n_____.\nWhat is its English translation?\n\n\"_____-_____\"",
+      "answers": [
+        "Dasein",
+        "being",
+        "there"
+      ]
+    },
+    {
+      "id": "phil-e3-q14",
+      "shelf": "e3-heidegger",
+      "term": "What is Heidegger's phrase for Nietzsche's \"herd mentality,\" which leads to an inauthentic mode of existence?",
+      "definition": "they, Care, Anticipatory, resoluteness",
+      "page": "Exam 3, Question 14",
+      "exam": 3,
+      "prompt": "What is Heidegger's phrase for Nietzsche's \"herd mentality,\" which leads to an inauthentic mode of existence?\n\nThe \"_____.\"\nAccording to Heidegger, our authentic mode of existence manifests in what kind of attitude?\n\n\"_____\"\nWhat is Heidegger's phrase for our authentic mode of existence that is projected toward the future?\n\n_____-_____.",
+      "answers": [
+        "they",
+        "Care",
+        "Anticipatory",
+        "resoluteness"
+      ]
+    },
+    {
+      "id": "phil-e3-q15",
+      "shelf": "e3-heidegger",
+      "term": "Heidegger considers \"truth\" (aletheia) as what?",
+      "definition": "concealment, Language",
+      "page": "Exam 3, Question 15",
+      "exam": 3,
+      "prompt": "Heidegger considers \"truth\" (aletheia) as what?\n\nUn-_____.\nWhat is the vehicle of this \"truth\"?\n\n_____.",
+      "answers": [
+        "concealment",
+        "Language"
+      ]
+    },
+    {
+      "id": "phil-e3-q16",
+      "shelf": "e3-heidegger",
+      "term": "What are the four common theories of truth?",
+      "definition": "Correspondence, Coherence, Pragmatic, Inter-subjective",
+      "page": "Exam 3, Question 16",
+      "exam": 3,
+      "prompt": "What are the four common theories of truth?\n\n_____\n_____\n_____\n_____",
+      "answers": [
+        "Correspondence",
+        "Coherence",
+        "Pragmatic",
+        "Inter-subjective"
+      ]
+    },
+    {
+      "id": "phil-e3-q17",
+      "shelf": "e3-heidegger",
+      "term": "John 17:17b equate \"truth\" with what?",
+      "definition": "Word, Person, supersedes, fulfill, determined",
+      "page": "Exam 3, Question 17",
+      "exam": 3,
+      "prompt": "John 17:17b equate \"truth\" with what?\n\nThe _____ of God.\nJohn 8:32 and 14:6 equate \"truth\" with what?\n\nThe _____ of Jesus Christ.\nWhat then is the relationship between the theories of truth and the Scriptures?\n\nThe truthfulness of the Scriptures _____ the theories of truth.\nThe Biblical View of Truth does _____ all the theories of truth.\nHowever, the truthfulness of the Word is not _____ by the theories of truth.",
+      "answers": [
+        "Word",
+        "Person",
+        "supersedes",
+        "fulfill",
+        "determined"
+      ]
+    },
+    {
+      "id": "phil-e3-q18",
+      "shelf": "e3-heidegger",
+      "term": "According to Heidegger, what is the most fundamental question of philosophy/metaphysics?",
+      "definition": "essents, far-reaching, deepest, ground, fundamental, existence, questioning, authentic",
+      "page": "Exam 3, Question 18",
+      "exam": 3,
+      "prompt": "According to Heidegger, what is the most fundamental question of philosophy/metaphysics?\n\n\"Why are there _____ (i.e., things that are, anything at all) rather than nothing?\"\nWhat are the four characteristics of this question?\n\nIt is the most _____ question because it involves everything.\nIt is the _____ question because it questions the _____ by asking, \"Why?\"\nIt is the most _____ question because it includes human _____ and questions the act of _____.\nIt is the most _____ question because it requires courage to ask this question.",
+      "answers": [
+        "essents",
+        "far-reaching",
+        "deepest",
+        "ground",
+        "fundamental",
+        "existence",
+        "questioning",
+        "authentic"
+      ]
+    },
+    {
+      "id": "phil-e3-q19",
+      "shelf": "e3-derrida",
+      "term": "What are the dates of Derrida's birth and death?",
+      "definition": "1930, 2004",
+      "page": "Exam 3, Question 19",
+      "exam": 3,
+      "prompt": "What are the dates of Derrida's birth and death?\n\nBirth: _____\nDeath: _____",
+      "answers": [
+        "1930",
+        "2004"
+      ]
+    },
+    {
+      "id": "phil-e3-q20",
+      "shelf": "e3-derrida",
+      "term": "What is the title of the paper Derrida presented at Johns Hopkins University in 1966?",
+      "definition": "Structure, Sign, Play, post, structuralist",
+      "page": "Exam 3, Question 20",
+      "exam": 3,
+      "prompt": "What is the title of the paper Derrida presented at Johns Hopkins University in 1966?\n\n\"_____, _____, and _____ in the Discourse of the Human Science.\"\nThis is regarded as the beginning of what movement?\n\nThe _____-_____ movement.",
+      "answers": [
+        "Structure",
+        "Sign",
+        "Play",
+        "post",
+        "structuralist"
+      ]
+    },
+    {
+      "id": "phil-e3-q21",
+      "shelf": "e3-derrida",
+      "term": "Name the four members of Yale School of Criticism beside Derrida.",
+      "definition": "de Man, Miller, Hartman, Bloom, deconstruction, reading, critical, philosophical, overdetermination",
+      "page": "Exam 3, Question 21",
+      "exam": 3,
+      "prompt": "Name the four members of Yale School of Criticism beside Derrida.\n\nPaul _____\nJ. Hillis _____\nGeoffrey _____\nHarold _____\nWhat is the name of the criticism they practiced?\n\nThe _____ criticism.\nWhat kind of critical approach is the above?\n\nIt is a mode of _____ a text.\nIt can be practiced by one with any _____ or _____ position.\nIt uses the _____ in language to read against the \"traditional\" or \"accepted\" view.",
+      "answers": [
+        "de Man",
+        "Miller",
+        "Hartman",
+        "Bloom",
+        "deconstruction",
+        "reading",
+        "critical",
+        "philosophical",
+        "overdetermination"
+      ]
+    },
+    {
+      "id": "phil-e3-q22",
+      "shelf": "e3-derrida",
+      "term": "According to Derrida, human sciences are the study of the _____.",
+      "definition": "event, center, structure, Being, presence, consciousness, God, man",
+      "page": "Exam 3, Question 22",
+      "exam": 3,
+      "prompt": "According to Derrida, human sciences are the study of the _____.\n\nSince the above is inaccessible, we project a _____ and build a _____ of knowledge around it.\n\nThe history of philosophy is, therefore, a substitution of one center term with another. Some of such center terms (in the order that Derrida lists) are\n\n_____\n_____\neidos, archē, telos, energeia, ousia (essence, existence, substance, subject)\nalētheia (\"truth\")\ntranscendentality\n_____\n_____\n_____",
+      "answers": [
+        "event",
+        "center",
+        "structure",
+        "Being",
+        "presence",
+        "consciousness",
+        "God",
+        "man"
+      ]
+    }
+  ]
+}

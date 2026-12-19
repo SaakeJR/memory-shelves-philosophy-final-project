@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="birch">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Study philosophy with interactive bookshelves, active recall, and locally saved progress.">
+  <title>Memory Shelves | Philosophy Final Project</title>
+  <link rel="stylesheet" href="./css/site.css">
+</head>
+<body>
+  <section id="startup" class="startup panel" role="status">
+    <h1>Opening Philosophy Final Project</h1>
+    <p id="startupMessage">Loading your study books.</p>
+    <button id="retry" hidden>Retry</button>
+    <noscript>JavaScript is required to study.</noscript>
+  </section>
+  <div id="app" hidden>
+    <header class="top">
+      <div class="brand">Memory Shelves<span>Philosophy Final Project</span></div>
+      <div class="row header-controls">
+        <button id="layout" role="switch" aria-checked="true" aria-label="Flashcard layout">Flashcard View</button>
+        <div class="theme-wrap">
+          <button id="themeButton" aria-expanded="false" aria-controls="themeMenu">Theme: Birch</button>
+          <div id="themeMenu" hidden>
+            <button data-theme-choice="birch">Birch</button>
+            <button data-theme-choice="cherry">Cherry</button>
+            <button data-theme-choice="dark-oak">Dark Oak</button>
+          </div>
+        </div>
+        <button id="help">Help</button>
+        <button id="feedbackLink">Feedback</button>
+      </div>
+    </header>
+    <section class="panel filterbar" aria-label="Study filters">
+      <div class="filter-controls">
+        <div class="topic-filter exam-filter"><span id="examLabel">Practice exams</span>
+          <details id="examFilter"><summary id="examSummary" aria-labelledby="examLabel examSummaryText"><span id="examSummaryText">All three exams</span></summary><div id="examOptions" class="topic-options" role="group" aria-labelledby="examLabel"></div></details>
+        </div>
+        <div class="topic-filter"><span id="topicLabel">Practice shelves</span>
+          <details id="topic"><summary id="topicSummary" aria-labelledby="topicLabel topicSummaryText"><span id="topicSummaryText">All available shelves</span></summary><div id="topicOptions" class="topic-options" role="group" aria-labelledby="topicLabel"></div></details>
+        </div>
+        <label class="shelf-visibility"><input type="checkbox" id="hideInactive"> Hide inactive shelves</label>
+      </div>
+      <div class="progress"><strong id="progress" aria-live="polite">0 / 0 known</strong><progress id="progressbar" aria-label="Known books in selected material" value="0" max="1"></progress></div>
+    </section>
+    <main id="workspace" class="workspace flashcard">
+      <section class="desk panel" aria-labelledby="deskTitle">
+        <div class="row between"><h2 id="deskTitle">Open book</h2><div class="row desk-controls"><button id="reset">Restart studying</button><button id="expand">Expand</button></div></div>
+        <div class="modes" role="group" aria-label="Study mode">
+          <button data-mode="place" aria-pressed="true">Placement</button>
+          <button data-mode="recall" aria-pressed="false">Hide Answer</button>
+          <button data-mode="reverse" aria-pressed="false">Hide Question</button>
+          <button data-mode="browse" aria-pressed="false">Browse</button>
+        </div>
+        <div id="studyActions">
+          <div class="actions">
+            <button id="auto" class="primary">Auto Place (I know it)</button>
+            <button id="shuffleBack">Shuffle Back (Keep studying)</button>
+            <button id="bottom">Bottom of Stack (Keep studying)</button>
+          </div>
+          <div id="dock" class="dock"></div>
+        </div>
+        <div id="browseActions" class="row" hidden><button id="previous">Previous</button><button id="next">Next</button><span id="browsePosition"></span></div>
+        <div class="feedback-notice" id="feedbackNotice" hidden>
+          <p id="notice" role="status" aria-live="polite"></p><div class="row"><button id="revealShelf" hidden>Reveal Shelf</button><button id="dismissNotice" aria-label="Dismiss placement feedback">Dismiss</button></div>
+        </div>
+        <article class="card" id="card" aria-live="polite">
+          <p id="source" class="source" hidden></p>
+          <h2 id="term"></h2><p id="definition"></p><button id="reveal" hidden>Reveal answer</button>
+        </article>
+        <section id="stackSection">
+          <div class="row between stackhead"><h2>Unsorted book stack <span id="remaining" class="small"></span></h2><button id="collapse" aria-expanded="true" aria-controls="stack">Collapse stack</button></div>
+          <div class="row stack-tools"><button id="shuffleAll">Shuffle remaining</button><button id="resetOrder">Reset order</button></div>
+          <div id="stack" class="stack" aria-label="Unsorted books"></div>
+        </section>
+      </section>
+      <section class="shelf-room" aria-labelledby="shelfTitle">
+        <div class="shelf-heading"><h2 id="shelfTitle">Philosophy bookshelf</h2><p>Connect each idea to its place.</p></div>
+        <div class="cabinet"><div class="plaque">Philosophy</div><div id="shelves"></div><p id="emptyShelves" class="empty-shelves" hidden>No shelves match your filters. Select an exam and a practice shelf to continue.</p><div class="woodfloor"></div></div>
+        <p id="shelfInstructions" class="small shelf-instructions">Drag the current book onto its shelf or tap the shelf directly. Scroll each shelf horizontally to see its books.</p>
+      </section>
+    </main>
+    <footer>Memory Shelves · Philosophy Final Project · Progress and preferences stay in this browser.</footer>
+  </div>
+  <dialog id="modal" aria-labelledby="modalTitle">
+    <div class="row between"><h2 id="modalTitle"></h2><button id="close" aria-label="Close dialog">Close</button></div>
+    <div id="modalBody"></div>
+  </dialog>
+  <div id="tutorial" class="tutorial" role="dialog" aria-modal="true" aria-labelledby="tutorialTitle" hidden>
+    <div id="tutorialSpot" class="tutorial-spot" aria-hidden="true"></div>
+    <section id="tutorialPanel" class="tutorial-panel">
+      <div class="row between"><span id="tutorialStep" class="small"></span><button id="tutorialSkip">Skip tutorial</button></div>
+      <h2 id="tutorialTitle"></h2><p id="tutorialText"></p>
+      <div id="tutorialExample" class="tutorial-example" hidden><strong>Example</strong><p>Think of Descartes's methodological skepticism. By placing the book on the Descartes shelf, you connect that idea with a memorable location.</p></div>
+      <div class="row between"><button id="tutorialPrevious">Previous</button><button id="tutorialNext" class="primary">Next</button></div>
+    </section>
+  </div>
+  <script defer src="./js/boot.js"></script>
+</body>
+</html>
